@@ -29,16 +29,6 @@
 </p>
 
 
-<!-- <p align="center">
-  <img src="https://streak-stats.demolab.com?user=makaty95&theme=tokyonight&hide_border=true" alt="streak" />
-</p> -->
-
-
-<p align="center">
-  <img data-importer="snake" src="https://raw.githubusercontent.com/makaty95/makaty95/snake-output/snake.svg" alt="Snake animation" />
-</p>
-
-
 
 
 <!-- FOOTER -->
